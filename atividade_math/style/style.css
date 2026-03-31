@@ -1,0 +1,87 @@
+body {
+    background-color: rgb(253, 239, 220);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.hidden {
+    display: none;
+}
+
+.card {
+    background: #ff5ddf8f ;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 10px 25px blanchedalmond;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color:azure
+}
+
+form div {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #982a80;
+    outline: none;
+    box-shadow: 0 0 5px rgba(177, 26, 132, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(191, 57, 140);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #891273;
+}
+
+#resultado {
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#resultado p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+#out-lucro {
+    font-size: 18px;
+}
